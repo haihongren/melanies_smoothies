@@ -1,3 +1,2 @@
-dependencies:
-  - streamlit[snowflake]
-  - requests
+streamlit[snowflake]
+requests
